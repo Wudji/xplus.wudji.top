@@ -60,6 +60,30 @@ h1{font-weight:400;font-synthesis:none;letter-spacing:.005em;line-height:1.08}
 .brand-sub,.issue,.kicker,.overline,.tile-num,.tile small{letter-spacing:.065em}
 @media(max-width:760px){.day{font-size:clamp(48px,12vw,86px)}.brand{font-size:42px}}
 @media(max-width:350px){.brand{font-size:36px}.section-heading h2{font-size:21px}}
+
+/* Download hierarchy: one primary route and two compact alternatives. */
+.links{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:13px 16px;align-items:stretch}
+.tile-primary{grid-row:span 2;padding:22px 24px;min-height:208px}
+.tile-primary .tile-top{margin-bottom:24px}
+.tile-primary h3{font-size:clamp(32px,4vw,44px);line-height:1.1}
+.tile-primary p{font-size:15px}
+.tile-primary .arrow{width:43px;height:43px;font-size:28px}
+.tile-primary .tile-label{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.recommended{display:inline-block;background:var(--green);border:1.5px solid var(--ink);box-shadow:2px 2px 0 var(--ink);padding:4px 9px;transform:rotate(-5deg);font:750 13px/1.2 var(--font-text);white-space:nowrap}
+.tile-secondary{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto auto;column-gap:12px;row-gap:2px;align-content:center;min-height:96px;padding:12px 16px}
+.tile-secondary .tile-top{display:contents}
+.tile-secondary .tile-num{grid-column:1;grid-row:1;font-size:10px}
+.tile-secondary .arrow{grid-column:2;grid-row:1/4;align-self:center;width:30px;height:30px;font-size:19px}
+.tile-secondary h3{grid-column:1;grid-row:2;font-size:22px;line-height:1.1;margin:2px 0 0}
+.tile-secondary p{grid-column:1;grid-row:3;font-size:12px}
+.tile-secondary small{display:none}
+@media(max-width:760px){
+  .links{grid-template-columns:1fr;gap:12px}
+  .tile-primary{grid-row:auto;min-height:170px;padding:19px 20px}
+  .tile-primary .tile-top{margin-bottom:15px}
+  .tile-primary h3{font-size:34px}
+  .tile-secondary{min-height:88px;padding:12px 16px}
+}
 </style>
 </head>
 <body>
@@ -76,9 +100,9 @@ h1{font-weight:400;font-synthesis:none;letter-spacing:.005em;line-height:1.08}
 <section class="date" aria-label="预计恢复时间"><div class="overline">BACK ONLINE / EXPECTED</div><div class="date-label">预计恢复时间</div><div class="year">2027</div><div class="day">01.15</div><div class="date-foot"><time datetime="2027-01-15">2027 年 1 月 15 日</time></div></section>
 <section class="downloads" aria-labelledby="download-title"><div class="section-heading"><span class="index">01</span><h2 id="download-title">其他下载渠道</h2></div>
 <div class="links">
-<a class="tile" href="https://pan.quark.cn/s/f198ef967468" target="_blank" rel="noopener noreferrer"><div class="tile-top"><span class="tile-num">01 / CLOUD</span><span class="arrow" aria-hidden="true">↗</span></div><h3>夸克网盘</h3><p>网盘下载入口</p><small>PAN.QUARK.CN</small></a>
-<a class="tile" href="https://modrinth.com/modpack/xplus-2.0-modpack-global" target="_blank" rel="noopener noreferrer"><div class="tile-top"><span class="tile-num">02 / FABRIC</span><span class="arrow" aria-hidden="true">↗</span></div><h3>Modrinth</h3><p>Fabric 版本</p><small>MODRINTH.COM</small></a>
-<a class="tile" href="https://modrinth.com/modpack/xplus-periotable-modpack-neoforge" target="_blank" rel="noopener noreferrer"><div class="tile-top"><span class="tile-num">03 / NEOFORGE</span><span class="arrow" aria-hidden="true">↗</span></div><h3>Modrinth</h3><p>NeoForge 版本</p><small>MODRINTH.COM</small></a>
+<a class="tile tile-primary" href="https://pan.quark.cn/s/f198ef967468" target="_blank" rel="noopener noreferrer"><div class="tile-top"><span class="tile-label"><span class="tile-num">01 / CLOUD</span><span class="recommended">推荐</span></span><span class="arrow" aria-hidden="true">↗</span></div><h3>夸克网盘</h3><p>网盘下载入口</p><small>PAN.QUARK.CN</small></a>
+<a class="tile tile-secondary" href="https://modrinth.com/modpack/xplus-2.0-modpack-global" target="_blank" rel="noopener noreferrer"><div class="tile-top"><span class="tile-num">02 / FABRIC</span><span class="arrow" aria-hidden="true">↗</span></div><h3>Modrinth</h3><p>Fabric 版本</p><small>MODRINTH.COM</small></a>
+<a class="tile tile-secondary" href="https://modrinth.com/modpack/xplus-periotable-modpack-neoforge" target="_blank" rel="noopener noreferrer"><div class="tile-top"><span class="tile-num">03 / NEOFORGE</span><span class="arrow" aria-hidden="true">↗</span></div><h3>Modrinth</h3><p>NeoForge 版本</p><small>MODRINTH.COM</small></a>
 </div></section>
 <section class="community"><div><h2>加入整合包交流群</h2><p>有任何问题，欢迎通过 QQ 群联系我们。</p></div><div><div class="groups">
 <button class="group" type="button" data-number="897201517" aria-label="复制一群群号 897201517"><span>① 群</span>897201517<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="1"/><path d="M16 8V4H4v12h4"/></svg></button>
