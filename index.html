@@ -84,6 +84,17 @@ h1{font-weight:400;font-synthesis:none;letter-spacing:.005em;line-height:1.08}
   .tile-primary h3{font-size:34px}
   .tile-secondary{min-height:88px;padding:12px 16px}
 }
+
+/* Edition stickers: strong contrast, compact enough for the secondary cards. */
+.version-tags{display:flex;align-items:center;flex-wrap:wrap;gap:7px 9px;margin-top:7px;min-width:0}
+.version-tag{display:inline-flex;align-items:center;justify-content:center;border:1.5px solid var(--ink);font:750 13px/1.35 var(--font-text);padding:4px 9px;white-space:nowrap;box-shadow:2px 2px 0 var(--ink)}
+.tag-java{background:#fffdf5}
+.tag-localized{background:var(--green);transform:rotate(-2deg)}
+.tag-global{background:var(--ink);color:#fffdf5;box-shadow:2px 2px 0 #9b9b88}
+.tile-primary .version-tag{font-size:15px;padding:6px 11px}
+.tile-secondary .version-tags{grid-column:1;grid-row:3;margin-top:4px;gap:5px 8px}
+.tile-secondary .version-tag{font-size:12px;padding:3px 7px}
+.loader-label{font:600 12px/1.4 var(--font-text)}
 </style>
 </head>
 <body>
@@ -100,9 +111,9 @@ h1{font-weight:400;font-synthesis:none;letter-spacing:.005em;line-height:1.08}
 <section class="date" aria-label="预计恢复时间"><div class="overline">BACK ONLINE / EXPECTED</div><div class="date-label">预计恢复时间</div><div class="year">2027</div><div class="day">01.15</div><div class="date-foot"><time datetime="2027-01-15">2027 年 1 月 15 日</time></div></section>
 <section class="downloads" aria-labelledby="download-title"><div class="section-heading"><span class="index">01</span><h2 id="download-title">其他下载渠道</h2></div>
 <div class="links">
-<a class="tile tile-primary" href="https://pan.quark.cn/s/f198ef967468" target="_blank" rel="noopener noreferrer"><div class="tile-top"><span class="tile-label"><span class="tile-num">01 / CLOUD</span><span class="recommended">推荐</span></span><span class="arrow" aria-hidden="true">↗</span></div><h3>夸克网盘</h3><p>网盘下载入口</p><small>PAN.QUARK.CN</small></a>
-<a class="tile tile-secondary" href="https://modrinth.com/modpack/xplus-2.0-modpack-global" target="_blank" rel="noopener noreferrer"><div class="tile-top"><span class="tile-num">02 / FABRIC</span><span class="arrow" aria-hidden="true">↗</span></div><h3>Modrinth</h3><p>Fabric 版本</p><small>MODRINTH.COM</small></a>
-<a class="tile tile-secondary" href="https://modrinth.com/modpack/xplus-periotable-modpack-neoforge" target="_blank" rel="noopener noreferrer"><div class="tile-top"><span class="tile-num">03 / NEOFORGE</span><span class="arrow" aria-hidden="true">↗</span></div><h3>Modrinth</h3><p>NeoForge 版本</p><small>MODRINTH.COM</small></a>
+<a class="tile tile-primary" href="https://pan.quark.cn/s/f198ef967468" target="_blank" rel="noopener noreferrer"><div class="tile-top"><span class="tile-label"><span class="tile-num">01 / CLOUD</span><span class="recommended">推荐</span></span><span class="arrow" aria-hidden="true">↗</span></div><h3>夸克网盘</h3><div class="version-tags"><span class="version-tag tag-java">Java版</span><span class="version-tag tag-localized">含汉化补丁</span></div><small>PAN.QUARK.CN</small></a>
+<a class="tile tile-secondary" href="https://modrinth.com/modpack/xplus-2.0-modpack-global" target="_blank" rel="noopener noreferrer"><div class="tile-top"><span class="tile-num">02 / FABRIC</span><span class="arrow" aria-hidden="true">↗</span></div><h3>Modrinth</h3><div class="version-tags"><span class="loader-label">Fabric 版本</span><span class="version-tag tag-global">国际英文版</span></div><small>MODRINTH.COM</small></a>
+<a class="tile tile-secondary" href="https://modrinth.com/modpack/xplus-periotable-modpack-neoforge" target="_blank" rel="noopener noreferrer"><div class="tile-top"><span class="tile-num">03 / NEOFORGE</span><span class="arrow" aria-hidden="true">↗</span></div><h3>Modrinth</h3><div class="version-tags"><span class="loader-label">NeoForge 版本</span><span class="version-tag tag-global">国际英文版</span></div><small>MODRINTH.COM</small></a>
 </div></section>
 <section class="community"><div><h2>加入整合包交流群</h2><p>有任何问题，欢迎通过 QQ 群联系我们。</p></div><div><div class="groups">
 <button class="group" type="button" data-number="897201517" aria-label="复制一群群号 897201517"><span>① 群</span>897201517<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="1"/><path d="M16 8V4H4v12h4"/></svg></button>
